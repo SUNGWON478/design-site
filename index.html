@@ -1,14 +1,162 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="ko">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeju Art Exchange | 제주 문화예술 교류</title>
+    <!-- Fonts -->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+    <header id="main-header">
+        <div class="logo">
+            <a href="/">JEJU<span class="mono">ART-EX</span></a>
+        </div>
+        <button id="menu-toggle" aria-label="메뉴 열기">
+            <span class="menu-label">MENU</span>
+            <div class="burger">
+                <span></span>
+                <span></span>
+            </div>
+        </button>
+    </header>
+
+    <nav id="overlay-nav">
+        <div class="nav-content">
+            <ul class="nav-links">
+                <li><a href="#about" data-text="우리에 관하여">ABOUT</a></li>
+                <li><a href="#members" data-text="예술가들">MEMBERS</a></li>
+                <li><a href="#events" data-text="교류와 파티">EVENTS</a></li>
+                <li><a href="#archive" data-text="기록">ARCHIVE</a></li>
+                <li><a href="#contact" data-text="문의">CONTACT</a></li>
+            </ul>
+            <div class="nav-meta">
+                <p class="mono">JEJU ISLAND, KOREA<br>SINCE 2024</p>
+                <div class="social-links">
+                    <a href="#">INSTAGRAM</a>
+                    <a href="#">YOUTUBE</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="hero">
+            <div class="hero-bg">
+                <!-- Image will be set in CSS or via JS -->
+            </div>
+            <div class="hero-content">
+                <h1 class="reveal-text">
+                    THE CONVERGENCE<br>
+                    <span class="indent">OF ART & ISLAND</span>
+                </h1>
+                <p class="hero-tagline mono">제주의 자연과 예술이 만나는 가장 뜨거운 순간</p>
+            </div>
+        </section>
+
+        <section id="manifesto">
+            <div class="container">
+                <div class="manifesto-grid">
+                    <div class="label mono">01 / PHILOSOPHY</div>
+                    <div class="content">
+                        <h2>우리는 섬의 원시적인 아름다움과 현대 예술의 창의적 에너지를 연결합니다.</h2>
+                        <p>제주-아트-이엑스(JEJU ART-EX)는 단순한 모임을 넘어, 제주라는 독특한 시공간에서 창작자들이 서로의 영감을 나누고 새로운 문화를 생산하는 플랫폼입니다. 우리는 밤새도록 이어지는 대화와 파티 속에서 가장 혁신적인 아이디어가 탄생한다고 믿습니다.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="members-preview">
+            <div class="section-header container">
+                <h3 class="mono">02 / MEMBERS</h3>
+            </div>
+            <div class="asym-grid container">
+                <div class="grid-item large">
+                    <div class="item-img" style="background-image: url('https://images.unsplash.com/photo-1549490349-8643362247b5?q=80&w=1000&auto=format&fit=crop');"></div>
+                    <div class="item-info">
+                        <span class="mono">PAINTER</span>
+                        <h4>KIM JEJU</h4>
+                    </div>
+                </div>
+                <div class="grid-item small">
+                    <div class="item-img" style="background-image: url('https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?q=80&w=1000&auto=format&fit=crop');"></div>
+                    <div class="item-info">
+                        <span class="mono">SCULPTOR</span>
+                        <h4>LEE OREUM</h4>
+                    </div>
+                </div>
+                <div class="grid-item medium">
+                    <div class="item-img" style="background-image: url('https://images.unsplash.com/photo-1513364776144-60967b0f800f?q=80&w=1000&auto=format&fit=crop');"></div>
+                    <div class="item-info">
+                        <span class="mono">MEDIA ART</span>
+                        <h4>PARK WAVE</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="view-all container">
+                <a href="#" class="more-link">VIEW ALL MEMBERS <span class="arrow">→</span></a>
+            </div>
+        </section>
+
+        <section id="events-preview">
+            <div class="container">
+                <div class="section-header">
+                    <h3 class="mono">03 / UPCOMING EVENTS</h3>
+                </div>
+                <div class="event-list">
+                    <div class="event-item">
+                        <div class="event-date mono">MAR 24, 2024</div>
+                        <div class="event-title">
+                            <h4>VOLCANIC NIGHT PARTY</h4>
+                            <p>화산암 지대에서 펼쳐지는 실험적 테크노와 미디어 아트의 밤</p>
+                        </div>
+                        <div class="event-action">
+                            <a href="#" class="rsvp-btn">RSVP</a>
+                        </div>
+                    </div>
+                    <div class="event-item">
+                        <div class="event-date mono">APR 12, 2024</div>
+                        <div class="event-title">
+                            <h4>SPRING EXCHANGE: FLOW</h4>
+                            <p>봄의 생동감을 주제로 한 예술가들의 라운드 테이블</p>
+                        </div>
+                        <div class="event-action">
+                            <a href="#" class="rsvp-btn">RSVP</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-logo">
+                    <h2>JEJU ART-EX</h2>
+                </div>
+                <div class="footer-contact">
+                    <p class="mono">CONTACT</p>
+                    <a href="mailto:hello@jejuartex.com">hello@jejuartex.com</a>
+                    <p>Jeju-si, Jeju-do, Republic of Korea</p>
+                </div>
+                <div class="footer-newsletter">
+                    <p class="mono">NEWSLETTER</p>
+                    <form>
+                        <input type="email" placeholder="YOUR EMAIL">
+                        <button type="submit">JOIN</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom mono">
+                <p>&copy; 2024 JEJU ART EXCHANGE. ALL RIGHTS RESERVED.</p>
+                <p>DESIGN INSPIRED BY SHED.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js" type="module"></script>
 </body>
 </html>
